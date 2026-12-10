@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://dmxpbe36gah63"]
+
+[ext_resource type="Script" uid="uid://cdabllflwy7hn" path="res://scripts/character_select.gd" id="1_x8mhf"]
+[ext_resource type="Texture2D" uid="uid://b8bgbkwp1sknn" path="res://DT-Sprites/1 Pink_Monster/Pink_Monster.png" id="2_uxcyu"]
+[ext_resource type="Texture2D" uid="uid://c3oy8gxq4w31x" path="res://DT-Sprites/2 Owlet_Monster/Owlet_Monster.png" id="3_fa52j"]
+[ext_resource type="Texture2D" uid="uid://daveabfi1iqir" path="res://DT-Sprites/3 Dude_Monster/Dude_Monster.png" id="4_5wdeo"]
+
+[node name="character_select" type="Control" unique_id=363840766]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_x8mhf")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1165173622]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+alignment = 1
+
+[node name="Button1" type="Button" parent="HBoxContainer" unique_id=1977738128]
+layout_mode = 2
+icon = ExtResource("2_uxcyu")
+
+[node name="Button2" type="Button" parent="HBoxContainer" unique_id=1421515203]
+layout_mode = 2
+icon = ExtResource("3_fa52j")
+
+[node name="Button3" type="Button" parent="HBoxContainer" unique_id=1025141710]
+layout_mode = 2
+offset_transform_enabled = true
+icon = ExtResource("4_5wdeo")

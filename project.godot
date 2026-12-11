@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Crown of Smog"
-run/main_scene="uid://dmxpbe36gah63"
+run/main_scene="uid://bbgx56wgpev2j"
 config/features=PackedStringArray("4.7", "Forward Plus")
 
 [autoload]

@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://bikxak18o1sp0"]
+
+[ext_resource type="Shader" uid="uid://cf4ejth8t4st5" path="res://smog_background.gdshader" id="1_m27td"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ralei"]
+shader = ExtResource("1_m27td")
+shader_parameter/speed1 = Vector2(0.02, 0.005)
+shader_parameter/speed2 = Vector2(-0.012, 0.01)
+shader_parameter/tint = Color(0.45, 0.5, 0.42, 1)
+shader_parameter/brightness = 1.0
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_5kuey"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_al4r6"]
+noise = SubResource("FastNoiseLite_5kuey")
+seamless = true
+
+[node name="MenuBackground" type="TextureRect" unique_id=303237097]
+texture_repeat = 2
+material = SubResource("ShaderMaterial_ralei")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("NoiseTexture2D_al4r6")
+expand_mode = 1

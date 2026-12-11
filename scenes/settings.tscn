@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://qodtkhiie7s4"]
 
 [ext_resource type="Script" uid="uid://e87qolxkd7bv" path="res://scripts/settings.gd" id="1_5p8wc"]
+[ext_resource type="PackedScene" uid="uid://bikxak18o1sp0" path="res://scenes/menu_background.tscn" id="2_r6d6q"]
 
 [node name="settings" type="Control" unique_id=1820767239]
 layout_mode = 3
@@ -10,6 +11,10 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_5p8wc")
+
+[node name="MenuBackground" parent="." unique_id=303237097 instance=ExtResource("2_r6d6q")]
+layout_mode = 0
+anchors_preset = 0
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1619778251]
 layout_mode = 0

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dmxpbe36gah63"]
 
 [ext_resource type="Script" uid="uid://cdabllflwy7hn" path="res://scripts/character_select.gd" id="1_x8mhf"]
-[ext_resource type="Texture2D" uid="uid://71737hr10wth" path="res://images.jpg" id="2_fa52j"]
+[ext_resource type="PackedScene" uid="uid://bikxak18o1sp0" path="res://scenes/menu_background.tscn" id="2_fa52j"]
 [ext_resource type="Texture2D" uid="uid://b8bgbkwp1sknn" path="res://DT-Sprites/1 Pink_Monster/Pink_Monster.png" id="2_uxcyu"]
 [ext_resource type="Texture2D" uid="uid://c3oy8gxq4w31x" path="res://DT-Sprites/2 Owlet_Monster/Owlet_Monster.png" id="3_fa52j"]
 [ext_resource type="Texture2D" uid="uid://daveabfi1iqir" path="res://DT-Sprites/3 Dude_Monster/Dude_Monster.png" id="4_5wdeo"]
@@ -13,10 +13,10 @@ offset_right = 40.0
 offset_bottom = 40.0
 script = ExtResource("1_x8mhf")
 
-[node name="Images" type="Sprite2D" parent="." unique_id=1836013346]
-position = Vector2(581.3695, 326.05914)
-scale = Vector2(1.5766498, 1.5696609)
-texture = ExtResource("2_fa52j")
+[node name="MenuBackground" parent="." unique_id=303237097 instance=ExtResource("2_fa52j")]
+layout_mode = 1
+offset_right = 1106.0
+offset_bottom = 607.0
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1165173622]
 texture_filter = 1

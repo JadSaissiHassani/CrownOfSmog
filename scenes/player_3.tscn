@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://jni3dw4jclum"]
 
+[ext_resource type="Script" uid="uid://dj43co6ld3djh" path="res://scripts/player_3.gd" id="1_dfedq"]
 [ext_resource type="Texture2D" uid="uid://be6a3677o5r2k" path="res://DT-Sprites/3 Dude_Monster/Dude_Monster_Attack1_4.png" id="1_rfqah"]
 [ext_resource type="Texture2D" uid="uid://c8a8100a3ynl6" path="res://DT-Sprites/3 Dude_Monster/Dude_Monster_Attack2_6.png" id="2_dfedq"]
 [ext_resource type="Texture2D" uid="uid://bivhvliah61oh" path="res://DT-Sprites/3 Dude_Monster/Dude_Monster_Death_8.png" id="3_7tuji"]
@@ -330,6 +331,7 @@ animations = [{
 radius = 8.062258
 
 [node name="player3" type="CharacterBody2D" unique_id=290480633]
+script = ExtResource("1_dfedq")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1268637655]
 texture_filter = 1
@@ -342,5 +344,6 @@ position = Vector2(-1, 8)
 shape = SubResource("CircleShape2D_al4r6")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=674488597]
+zoom = Vector2(2.5, 2.5)
 position_smoothing_enabled = true
 rotation_smoothing_enabled = true
